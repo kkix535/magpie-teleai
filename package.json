@@ -1,0 +1,13 @@
+{
+  "name": "magpie-teleai",
+  "version": "1.0.0",
+  "description": "天翼 teleAI (api-maas.teleai.com.cn) as a Magpie provider — API key auth, DNS-bypass fetch",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "magpie": {
+    "maxConcurrency": 4
+  },
+  "keywords": ["magpie", "magpie-plugin", "teleai", "chinatelecom"],
+  "license": "MIT"
+}
