@@ -1,0 +1,1 @@
+{"package": "magpie-teleai", "name": "天翼 teleAI", "providers": ["teleai"], "summary": {"en": "China Telecom teleAI (api-maas.teleai.com.cn) provider for Magpie — API key auth, DNS-bypass fetch.", "zh": "天翼 teleAI (api-maas.teleai.com.cn) 接入 magpie，API key 登录，插件内直连 IP 绕过 DNS 解析问题。"}}
