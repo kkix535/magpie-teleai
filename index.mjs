@@ -11,7 +11,7 @@ const API_BASE = `https://${API_HOST}/v1`
 const MODELS = {
   "xing4.1-preview": {
     name: "Xing 4.1 Preview",
-    limit: { context: 128000, output: 8192 },
+    limit: { context: 1000000, output: 328000 },
     tool_call: true,
     reasoning: true,
     attachment: false,
